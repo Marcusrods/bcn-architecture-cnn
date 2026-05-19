@@ -1,0 +1,24 @@
+# requires Python >= 3.10
+# Deep learning core
+torch
+torchvision
+
+# Data acquisition
+icrawler
+
+# Image & data handling
+Pillow
+numpy
+pandas
+
+# Plotting and metrics
+matplotlib
+seaborn
+scikit-learn
+
+# Misc
+tqdm
+
+# Notebook dependencies
+ipykernel
+ipywidgets
